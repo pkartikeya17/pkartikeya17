@@ -6,7 +6,7 @@ Email 👉 ✉️ **kartikeya15437@gmail.com** . 😊😊
 - 🔭 **I’m currently working on:** Machine Learning
 - 🌱 **I’m currently learning:** Deep Learning
 - 📫 **How to reach me:** kartikeya15437@gmail.com
-- 
+  
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kartikeya-pandey-58724340b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kartikeya15437@gmail.com) 
 
